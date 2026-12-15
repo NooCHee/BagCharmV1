@@ -1,0 +1,70 @@
+{
+    "name": "spsidey",
+    "width": 160,
+    "height": 160,
+    "format": "RGB565",
+    "byte_order": "big_endian",
+    "loop": true,
+    "frames": [
+        {
+            "file": "frame_000.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_001.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_002.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_003.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_004.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_005.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_006.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_007.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_008.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_009.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_010.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_011.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_012.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_013.rgb565",
+            "duration_ms": 250
+        },
+        {
+            "file": "frame_014.rgb565",
+            "duration_ms": 250
+        }
+    ]
+}

@@ -1,0 +1,38 @@
+{
+    "name": "wanda",
+    "width": 160,
+    "height": 160,
+    "format": "RGB565",
+    "byte_order": "big_endian",
+    "loop": true,
+    "frames": [
+        {
+            "file": "frame_000.rgb565",
+            "duration_ms": 500
+        },
+        {
+            "file": "frame_001.rgb565",
+            "duration_ms": 500
+        },
+        {
+            "file": "frame_002.rgb565",
+            "duration_ms": 500
+        },
+        {
+            "file": "frame_003.rgb565",
+            "duration_ms": 500
+        },
+        {
+            "file": "frame_004.rgb565",
+            "duration_ms": 500
+        },
+        {
+            "file": "frame_005.rgb565",
+            "duration_ms": 500
+        },
+        {
+            "file": "frame_006.rgb565",
+            "duration_ms": 500
+        }
+    ]
+}
